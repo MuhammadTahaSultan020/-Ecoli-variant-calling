@@ -1,0 +1,11 @@
+name: variant-calling
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bwa
+  - sra-tools
+  - bcftools
+  - fastqc
+  - samtools
+  - fastp

@@ -1,0 +1,14 @@
+# Raw and intermediate data - too large for git, regenerate via scripts
+data/*.fastq
+data/SRR2584863/
+reference/*.fasta
+reference/*.fasta.*
+results/aligned/*.sam
+results/aligned/*.bam
+results/aligned/*.bam.bai
+results/trimmed/*.fastq
+
+# Keep the actual results/reports (small, valuable)
+!results/fastqc/*.html
+!results/trimmed/fastp_report.html
+!results/variants/*.vcf
