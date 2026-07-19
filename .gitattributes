@@ -1,0 +1,5 @@
+results/fastqc/*.html linguist-generated=true
+results/fastqc/*.zip linguist-generated=true
+results/trimmed/*.html linguist-generated=true
+results/trimmed/*.json linguist-generated=true
+results/variants/*.vcf linguist-generated=true
