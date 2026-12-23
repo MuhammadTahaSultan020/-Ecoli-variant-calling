@@ -1,5 +1,9 @@
 # E. coli Variant Calling
 
+**Author:** Muhammad Taha Sultan — BS Bioinformatics, Quaid-i-Azam University, Islamabad  
+[Website](https://muhammadtahasultan020.github.io) · [GitHub profile](https://github.com/MuhammadTahaSultan020)
+
+
 This is a small variant-calling project I built to actually practice the full workflow — from raw sequencing reads all the way to a real list of genetic variants — instead of just reading about how it's done.
 
 I used *E. coli* (specifically the K-12 MG1655 reference strain) because it's small enough to run on a normal laptop, fully public, and it's what most beginner variant-calling tutorials use for exactly that reason.
@@ -39,6 +43,25 @@ cd scripts
 
 samtools, bwa, bcftools, fastqc, fastp, sra-tools — all installed via Conda/Bioconda.
 
+## Repository structure
+
+```text
+scripts/run_pipeline.sh   End-to-end pipeline script
+environment.yml           Conda environment (BWA, bcftools, FastQC, fastp, samtools, sra-tools)
+results/fastqc/           FastQC reports for the raw reads
+results/trimmed/          fastp trimming reports
+results/variants/         Final variant calls (SRR2584863.vcf)
+```
+
+## Data sources
+
+- Reference genome: *E. coli* K-12 MG1655, NCBI accession NC_000913.3
+- Sequencing reads: NCBI SRA run SRR2584863 (paired-end, ~1.5M reads, 150 bp)
+
 ## Why I built this
 
 I'm a bioinformatics undergrad building toward research and computational biology work, and I wanted a real, complete example of this workflow under my belt — not just theoretical knowledge of what alignment or variant calling *is*, but actually having done it, hit a real mistake, and fixed it properly.
+
+---
+
+Part of the bioinformatics portfolio of **Muhammad Taha Sultan** (BS Bioinformatics, Quaid-i-Azam University, Islamabad). More projects: [https://muhammadtahasultan020.github.io](https://muhammadtahasultan020.github.io) · [github.com/MuhammadTahaSultan020](https://github.com/MuhammadTahaSultan020)
