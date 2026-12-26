@@ -8,6 +8,8 @@ REF="../reference/ecoli_reference.fasta"
 SAMPLE="SRR2584863"
 THREADS=4
 
+mkdir -p ../reference ../data ../results/fastqc ../results/trimmed ../results/aligned ../results/variants
+
 echo "=== Step 1: Downloading reference genome ==="
 cd ../reference
 if [ ! -f ecoli_reference.fasta ]; then
@@ -49,7 +51,7 @@ bwa mem -t $THREADS $REF \
 echo "=== Step 6: Sort and index alignment ==="
 samtools sort -@ $THREADS -o ../results/aligned/${SAMPLE}.sorted.bam ../results/aligned/${SAMPLE}.sam
 samtools index ../results/aligned/${SAMPLE}.sorted.bam
-samtools flagstat ../results/aligned/${SAMPLE}.sorted.bam
+samtools flagstat ../results/aligned/${SAMPLE}.sorted.bam | tee ../results/aligned/${SAMPLE}.flagstat.txt
 
 echo "=== Step 7: Variant calling ==="
 mkdir -p ../results/variants
