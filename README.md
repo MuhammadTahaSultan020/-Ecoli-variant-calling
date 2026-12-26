@@ -28,7 +28,7 @@ The first time I ran variant calling, I didn't notice that bcftools defaults to 
 
 ## Result
 
-**34,384 variants** identified across the genome — real positions where this sequenced sample differs from the reference strain, each backed by actual read depth and quality scores.
+**34,384 unfiltered variant records** called against *E. coli* K-12 MG1655 (NC_000913.3): 34,109 SNPs and 275 indel/other records. Important context: SRR2584863 is clone REL7179B from generation 15,000 of the Lenski long-term evolution experiment, an *E. coli* B lineage whose ancestor is REL606 — so most of these differences represent divergence between the B and K-12 strains, not mutations accumulated during the experiment. No QUAL/depth filter was applied (302 records have QUAL < 30; 644 have depth < 10). Rerunning against REL606 is the planned correction.
 
 ## How to run it
 
@@ -56,7 +56,7 @@ results/variants/         Final variant calls (SRR2584863.vcf)
 ## Data sources
 
 - Reference genome: *E. coli* K-12 MG1655, NCBI accession NC_000913.3
-- Sequencing reads: NCBI SRA run SRR2584863 (paired-end, ~1.5M reads, 150 bp)
+- Sequencing reads: NCBI SRA run SRR2584863, clone REL7179B, Lenski long-term evolution experiment generation 15,000 (paired-end, 1,553,259 read pairs, 150 bp); ancestral strain *E. coli* B REL606
 
 ## Why I built this
 
