@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##contig=<ID=NC_012967.1,length=4629812>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+NC_012967.1	1000	.	A	G	60	.	DP=50
+NC_012967.1	2000	.	C	T	10	.	DP=50
+NC_012967.1	3000	.	G	A	60	.	DP=5
+NC_012967.1	4000	.	AT	A	45	.	DP=30

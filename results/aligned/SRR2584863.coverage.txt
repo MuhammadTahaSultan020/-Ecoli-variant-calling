@@ -1,0 +1,2 @@
+#rname	startpos	endpos	numreads	covbases	coverage	meandepth	meanbaseq	meanmapq
+NC_012967.1	1	4629812	2618907	4622870	99.8501	80.1576	34.4	58.6

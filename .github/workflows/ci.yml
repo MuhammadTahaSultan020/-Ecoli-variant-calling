@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install bcftools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq bcftools
+      - name: Run smoke tests
+        run: bash tests/test_smoke.sh
+      - name: Verify committed evidence is internally consistent
+        run: |
+          raw=$(bcftools view -H results/variants/SRR2584863.raw.vcf.gz | wc -l)
+          filt=$(bcftools view -H results/variants/SRR2584863.filtered.vcf.gz | wc -l)
+          echo "raw=$raw filtered=$filt"
+          test "$filt" -le "$raw"
+          # every filtered record really passes the stated filter
+          bad=$(bcftools filter -e 'QUAL>=30 && INFO/DP>=10' \
+                results/variants/SRR2584863.filtered.vcf.gz | grep -vc '^#' || true)
+          test "$bad" -eq 0

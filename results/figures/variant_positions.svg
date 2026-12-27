@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="28" font-size="16" font-weight="bold" fill="#111827">Filtered variants vs REL606 (NC_012967.1) — 27 records</text>
+<text x="70" y="52" font-size="13" fill="#111827">SNPs (n=21)</text>
+<line x1="70" y1="130" x2="940" y2="130" stroke="#9ca3af" stroke-width="1"/>
+<line x1="71.9" y1="130" x2="71.9" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>9972 QUAL=225.417</title></line>
+<line x1="119.5" y1="130" x2="119.5" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>263235 QUAL=228.226</title></line>
+<line x1="123.0" y1="130" x2="123.0" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>281923 QUAL=225.417</title></line>
+<line x1="140.8" y1="130" x2="140.8" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>377000 QUAL=228.355</title></line>
+<line x1="191.9" y1="130" x2="191.9" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>648692 QUAL=225.417</title></line>
+<line x1="320.3" y1="130" x2="320.3" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>1331794 QUAL=225.422</title></line>
+<line x1="395.7" y1="130" x2="395.7" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>1733343 QUAL=225.417</title></line>
+<line x1="522.4" y1="130" x2="522.4" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>2407766 QUAL=228.257</title></line>
+<line x1="529.8" y1="130" x2="529.8" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>2446984 QUAL=225.417</title></line>
+<line x1="562.0" y1="130" x2="562.0" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>2618472 QUAL=228.337</title></line>
+<line x1="570.9" y1="130" x2="570.9" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>2665639 QUAL=225.417</title></line>
+<line x1="633.6" y1="130" x2="633.6" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>2999330 QUAL=225.417</title></line>
+<line x1="697.5" y1="130" x2="697.5" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3339313 QUAL=228.425</title></line>
+<line x1="709.2" y1="130" x2="709.2" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3401754 QUAL=225.417</title></line>
+<line x1="724.3" y1="130" x2="724.3" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3481820 QUAL=225.417</title></line>
+<line x1="725.6" y1="130" x2="725.6" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3488669 QUAL=225.422</title></line>
+<line x1="801.9" y1="130" x2="801.9" y2="107.1" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3895000 QUAL=57.4147</title></line>
+<line x1="804.7" y1="130" x2="804.7" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>3909807 QUAL=225.417</title></line>
+<line x1="840.5" y1="130" x2="840.5" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>4100183 QUAL=225.417</title></line>
+<line x1="859.6" y1="130" x2="859.6" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>4201958 QUAL=225.417</title></line>
+<line x1="937.5" y1="130" x2="937.5" y2="70.0" stroke="#0f766e" stroke-width="1.6" stroke-opacity="0.75"><title>4616538 QUAL=228.422</title></line>
+<text x="70" y="167" font-size="13" fill="#111827">Indels / other (n=6)</text>
+<line x1="70" y1="245" x2="940" y2="245" stroke="#9ca3af" stroke-width="1"/>
+<line x1="151.4" y1="245" x2="151.4" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>433359 QUAL=228.413</title></line>
+<line x1="159.1" y1="245" x2="159.1" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>473901 QUAL=228.405</title></line>
+<line x1="465.3" y1="245" x2="465.3" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>2103887 QUAL=215.061</title></line>
+<line x1="508.5" y1="245" x2="508.5" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>2333538 QUAL=228.402</title></line>
+<line x1="803.1" y1="245" x2="803.1" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>3901455 QUAL=225.417</title></line>
+<line x1="902.7" y1="245" x2="902.7" y2="185.0" stroke="#b45309" stroke-width="1.6" stroke-opacity="0.75"><title>4431393 QUAL=228.421</title></line>
+<text x="70.0" y="282" font-size="11" text-anchor="middle" fill="#4b5563">0 Mb</text>
+<line x1="70.0" y1="268" x2="70.0" y2="274" stroke="#9ca3af"/>
+<text x="257.9" y="282" font-size="11" text-anchor="middle" fill="#4b5563">1 Mb</text>
+<line x1="257.9" y1="268" x2="257.9" y2="274" stroke="#9ca3af"/>
+<text x="445.8" y="282" font-size="11" text-anchor="middle" fill="#4b5563">2 Mb</text>
+<line x1="445.8" y1="268" x2="445.8" y2="274" stroke="#9ca3af"/>
+<text x="633.7" y="282" font-size="11" text-anchor="middle" fill="#4b5563">3 Mb</text>
+<line x1="633.7" y1="268" x2="633.7" y2="274" stroke="#9ca3af"/>
+<text x="821.7" y="282" font-size="11" text-anchor="middle" fill="#4b5563">4 Mb</text>
+<line x1="821.7" y1="268" x2="821.7" y2="274" stroke="#9ca3af"/>
+<text x="70" y="298" font-size="10" fill="#6b7280">Position on NC_012967.1 (4,629,812 bp); tick height = QUAL (capped at 200). Generated by scripts/plot_variants.py from the filtered VCF.</text>
+</svg>

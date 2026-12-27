@@ -1,11 +1,14 @@
+# Pinned to the exact versions used for the verified REL606 rerun
+# (December 2026). Reads are fetched directly from ENA with MD5 checks,
+# so sra-tools is no longer required.
 name: variant-calling
 channels:
   - bioconda
   - conda-forge
 dependencies:
-  - bwa
-  - sra-tools
-  - bcftools
-  - fastqc
-  - samtools
-  - fastp
+  - bwa=0.7.19
+  - samtools=1.25
+  - bcftools=1.25
+  - fastqc=0.13.0
+  - fastp=1.4.0
+  - python>=3.10

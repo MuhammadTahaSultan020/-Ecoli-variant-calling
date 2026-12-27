@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite it as below."
+title: "E. coli Variant Calling: REL7179B vs ancestral REL606"
+authors:
+  - family-names: "Sultan"
+    given-names: "Muhammad Taha"
+    affiliation: "BS Bioinformatics, Quaid-i-Azam University, Islamabad"
+    orcid: "https://orcid.org/0009-0004-8849-6334"
+repository-code: "https://github.com/MuhammadTahaSultan020/-Ecoli-variant-calling"
+license: MIT
+keywords:
+  - bioinformatics
+  - variant-calling
+  - e-coli
+  - lenski-ltee
+  - bwa
+  - bcftools
